@@ -1,0 +1,179 @@
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.settings-form__section {
+  margin: 0;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #dfe3ea;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.settings-form__section legend {
+  padding: 0 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 650;
+  color: #2c313a;
+}
+
+.settings-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+.settings-form__field:first-of-type {
+  margin-top: 0.75rem;
+}
+
+.settings-form__field label {
+  font-size: 0.875rem;
+  font-weight: 550;
+  color: #3b4250;
+}
+
+.settings-form__field input[type="text"],
+.settings-form__field input[type="email"],
+.settings-form__field select {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #c8ceda;
+  border-radius: 8px;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.settings-form__field input:focus,
+.settings-form__field select:focus {
+  outline: none;
+  border-color: #4f6ef7;
+  box-shadow: 0 0 0 3px rgba(79, 110, 247, 0.18);
+}
+
+.settings-form__field input[aria-invalid="true"],
+.settings-form__field input[aria-invalid="true"]:focus {
+  border-color: #d9304e;
+  box-shadow: 0 0 0 3px rgba(217, 48, 78, 0.15);
+}
+
+.settings-form__error {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: #c62828;
+}
+
+.settings-form__checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+.settings-form__checkbox:first-of-type {
+  margin-top: 0.75rem;
+}
+
+.settings-form__checkbox input {
+  margin-top: 0.2rem;
+  width: 1rem;
+  height: 1rem;
+  accent-color: #4f6ef7;
+  flex-shrink: 0;
+}
+
+.settings-form__checkbox span {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.settings-form__checkbox strong {
+  font-size: 0.875rem;
+  font-weight: 550;
+}
+
+.settings-form__checkbox small {
+  font-size: 0.8125rem;
+  color: #5c6370;
+}
+
+.settings-form__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  padding-top: 0.25rem;
+}
+
+.settings-form__submit {
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: #4f6ef7;
+  cursor: pointer;
+  transition: background 0.15s ease, opacity 0.15s ease;
+}
+
+.settings-form__submit:hover:not(:disabled) {
+  background: #3d59d4;
+}
+
+.settings-form__submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.settings-form__status {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.settings-form__status--success {
+  color: #2e7d32;
+}
+
+.settings-form__status--error {
+  color: #c62828;
+}
+
+@media (prefers-color-scheme: dark) {
+  .settings-form__section {
+    border-color: #2e333d;
+    background: #1c1f26;
+  }
+
+  .settings-form__section legend {
+    color: #e8eaed;
+  }
+
+  .settings-form__field label {
+    color: #c4c9d4;
+  }
+
+  .settings-form__field input[type="text"],
+  .settings-form__field input[type="email"],
+  .settings-form__field select {
+    border-color: #3a404c;
+    background: #12151a;
+  }
+
+  .settings-form__checkbox small {
+    color: #a0a6b1;
+  }
+}
+
+@media (max-width: 480px) {
+  .settings-form__section {
+    padding: 1rem 1.1rem;
+  }
+}
